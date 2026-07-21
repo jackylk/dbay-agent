@@ -8,6 +8,9 @@ management:
         include: health,info
 
 spring:
+  threads:
+    virtual:
+      enabled: ${SPRING_THREADS_VIRTUAL_ENABLED:true}
   datasource:
     url: ${DBAY_AGENT_DB_URL:jdbc:h2:file:/tmp/dbay-agent/agent-state;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;AUTO_SERVER=TRUE}
     username: ${DBAY_AGENT_DB_USER:sa}

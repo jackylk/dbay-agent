@@ -4,7 +4,7 @@ image:
   pullPolicy: IfNotPresent
 
 lakebase:
-  apiBaseUrl: "https://api.dbay.cloud:8443/api/v1"
+  apiBaseUrl: "http://api.dbay.cloud:8088/api/v1"
   serviceTokenSecret:
     enabled: false
     name: dbay-agent-lakebase-token

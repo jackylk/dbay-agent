@@ -17,7 +17,7 @@ if [ -z "$JAR" ]; then
   exit 1
 fi
 
-BASE_IMAGE="${BASE_IMAGE:-eclipse-temurin:17-jre}"
+BASE_IMAGE="${BASE_IMAGE:-eclipse-temurin:21-jre}"
 TMPFILE="$(mktemp "$PROJECT_DIR/dbay-agent-api/Dockerfile.dbay-agent-api.XXXXXX")"
 trap 'rm -f "$TMPFILE"' EXIT
 cat > "$TMPFILE" <<DOCKERFILE
